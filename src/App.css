@@ -62,3 +62,11 @@ button:hover {
 #divide, #multiply, #subtract, #add {
   background-color: #616161;
 }
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #666;
+  display: flex;
+}
