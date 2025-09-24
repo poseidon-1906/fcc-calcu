@@ -1,0 +1,64 @@
+.calculator-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculator {
+  width: 320px;
+  border: 2px solid #333;
+  border-radius: 5px;
+}
+
+.display {
+  background-color: #000;
+  color: #fff;
+  text-align: right;
+  padding: 10px;
+}
+
+.formula {
+  min-height: 20px;
+  font-size: 1em;
+  color: #f9a825;
+}
+
+.output {
+  font-size: 2em;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 1px;
+}
+
+button {
+  background-color: #424242;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #616161;
+}
+
+.jumbo {
+  grid-column: span 2;
+}
+
+#equals {
+  background-color: #f9a825;
+}
+
+#clear {
+  background-color: #d32f2f;
+}
+
+#divide, #multiply, #subtract, #add {
+  background-color: #616161;
+}
